@@ -1,8 +1,9 @@
 # 🚗 Ford Car Price Predictor
 
-https://github.com/Sheharyar-Sarmad/Car-Price-Predictor-Model - Git Hub Repo Link
-https://www.kaggle.com/code/sheharyarsarmad/ford-car-price-prediction - My Kaggle Code Link
-https://www.kaggle.com/datasets/adhurimquku/ford-car-price-prediction - You can practice by our own as well 
+[![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-blue)](https://www.kaggle.com/code/sheharyarsarmad/ford-car-price-prediction)
+[![GitHub](https://img.shields.io/badge/GitHub-Repo-green)](https://github.com/Sheharyar-Sarmad/Car-Price-Predictor-Mode)
+[![Python](https://img.shields.io/badge/Python-3.8+-yellow)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-red)](LICENSE)
 
 Predicting used Ford car prices with **84.5% accuracy** using Linear Regression — on the first try!
 
