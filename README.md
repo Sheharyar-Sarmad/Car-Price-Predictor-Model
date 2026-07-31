@@ -59,5 +59,5 @@ This project builds a machine learning model to predict the price of used Ford c
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Sheharyar-Sarmad/Car-Price-Predictor-Mode.git
-cd Car-Price-Predictor-Mode
+git clone https://github.com/Sheharyar-Sarmad/Car-Price-Predictor-Model.git
+cd Car-Price-Predictor-Model
